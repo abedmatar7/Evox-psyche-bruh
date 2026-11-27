@@ -1,0 +1,27 @@
+{
+  "response": [
+    {
+      "maintainer": "YOUR_NAME",
+      "currently_maintained": true,
+      "oem": "Xiaomi",
+      "device": "12X",
+      "filename": "EvolutionX-17.0-YYYYMMDD-psyche-12.4-Unofficial.zip",
+      "download": "https://downloads.example.com/psyche/EvolutionX-17.0-YYYYMMDD-psyche-12.4-Unofficial.zip",
+      "timestamp": 0,
+      "md5": "REPLACE_WITH_MD5",
+      "sha256": "REPLACE_WITH_SHA256",
+      "size": 0,
+      "version": "12.4",
+      "buildtype": "userdebug",
+      "forum": "",
+      "firmware": "",
+      "paypal": "",
+      "github": "YOUR_GITHUB",
+      "initial_installation_images": [
+        "boot",
+        "dtbo",
+        "vendor_boot"
+      ]
+    }
+  ]
+}

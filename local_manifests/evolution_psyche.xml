@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Evolution X 17 device stack for the Xiaomi 12X (psyche, SM8250, 2112123AG).
+
+  Every project is pinned to an exact commit. Do not replace these revisions
+  with branch names if you want reproducible builds. See docs/MAINTENANCE.md
+  before changing anything.
+-->
+<manifest>
+  <remote name="psyche-github"
+          fetch="https://github.com/xiaomi-psyche-dev"
+          sync-c="true"
+          sync-j="4" />
+  <remote name="psyche-gitlab"
+          fetch="https://gitlab.com/mtkpapa"
+          sync-c="true"
+          sync-j="4" />
+
+  <!-- Device tree: Evolution X 17 bringup (bq2), 2026-09-17. -->
+  <project path="device/xiaomi/psyche"
+           name="android_device_xiaomi_psyche"
+           remote="psyche-github"
+           revision="25b1977746f12eb4fd7eaff5de805db960491270" />
+
+  <!-- Shared SM8250 device tree, 2026-09-12. -->
+  <project path="device/xiaomi/sm8250-common"
+           name="android_device_xiaomi_sm8250-common"
+           remote="psyche-github"
+           revision="d86f3fac89714512b2a850a20db152232f633805" />
+
+  <!-- Xiaomi hardware interfaces (fingerprint, sensors, touch, etc.). -->
+  <project path="hardware/xiaomi"
+           name="android_hardware_xiaomi"
+           remote="psyche-github"
+           revision="e0b0fa0cf9b5a5c5f174a1c3a6e8d63cc361c1d1" />
+
+  <!-- 4.19 Kona kernel with the psyche defconfig, 2026-08-26. -->
+  <project path="kernel/xiaomi/sm8250"
+           name="android_kernel_xiaomi_sm8250"
+           remote="psyche-github"
+           revision="559d3b2e15ae0eea53c264fd20a71fd8c351f4a3" />
+
+  <!-- Shared proprietary blobs, 2026-08-18. -->
+  <project path="vendor/xiaomi/sm8250-common"
+           name="proprietary_vendor_xiaomi_sm8250-common"
+           remote="psyche-github"
+           revision="29fffeddca237747e21f21ec498777c068e71c94" />
+
+  <!-- Psyche-only proprietary blobs, 2026-02-05 (public GitLab mirror). -->
+  <project path="vendor/xiaomi/psyche"
+           name="proprietary_vendor_xiaomi_psyche"
+           remote="psyche-gitlab"
+           revision="aacc83767d3293f7b70cd6cc74b05b9d942ac0ce" />
+
+  <!-- Stock MIUI camera for psyche, 2026-02-01. -->
+  <project path="vendor/xiaomi/camera"
+           name="vendor_xiaomi_camera"
+           remote="psyche-gitlab"
+           revision="3334400326fd2f408b794642ba750cb0e03c796e" />
+</manifest>
